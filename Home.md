@@ -22,7 +22,8 @@
 
 <div align = "left">
 <a herf="https://www.youtube.com/watch?v=ycRDXeVWJTI">
-<img src ="https://w7.pngwing.com/pngs/895/199/png-transparent-spider-man-heroes-download-with-transparent-background-free-thumbnail.png" style="width=60%"></a>
+<img src ="https://w7.pngwing.com/pngs/895/199/png-transparent-spider-man-heroes-download-with-transparent-background-free-thumbnail.png" style="width=60%;">
+</a>
 </div>
 
 
